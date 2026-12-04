@@ -1,18 +1,20 @@
 # EcoHomeAdvisor
 
-Applicazione web per il monitoraggio dei consumi elettrici domestici.
-Frontend in HTML, CSS e JavaScript puri (nessun framework); backend Node.js + Express + SQLite.
+Progetto universitario, applicazione web single page, l'applicazione nascia sul bisogno delle persone 
+nel voler rendere il mondo più ecosostenibile emettendo meno CO2 e anche risparmiando soldi sulle bollette di casa,
+tenendo d'occhio i consumi in tempo reale degli eletrodomestici con l'utilizzo di un dispositivo con sensosri IOT che
+comunica con l'applicazione web.
+Il progetto simula i consumi dei vari eletrodomesti attraverso una pagina dedicata (ingranaggio) non è veramente collegata
+ad un dispositivo. 
 
 ## Avvio
-
-Serve Node.js 22 o successivo.
 
 ```
 npm install
 npm run dev
 ```
 
-Apri http://localhost:3001: lo stesso server fornisce le pagine e le API (`/api`).
+Aprire http://localhost:3001: lo stesso server fornisce le pagine e le API (`/api`).
 Al primo avvio viene creato `backend/dati.db` con 8 elettrodomestici e 60 giorni di storico;
 finché il server è acceso, il simulatore aggiunge una lettura per dispositivo ogni 3 secondi.
 Per ripartire da zero: fermare il server, eliminare i file `backend/dati.db*` e riavviare.
@@ -57,8 +59,7 @@ frontend/
 
 ## Limiti
 
-- Nessun dispositivo fisico e nessun riconoscimento reale: ogni lettura nasce già associata al suo elettrodomestico.
-- Prezzo (0,2726 €/kWh), fattore di emissione (0,4 kg CO₂/kWh) e soglia di potenza (3000 W) sono costanti.
-- CO₂ risparmiata, EcoPunti e i contenuti delle pagine statiche sono dimostrativi.
-- Con il simulatore sempre acceso il database cresce di circa 230.000 righe al giorno.
-- Applicazione ad utente singolo, senza autenticazione, pensata per l'uso in locale.
+- Prezzo (0,2726 €/kWh), fattore di emissione (0,4 kg CO₂/kWh) sono dati simulati e non rispecchiano la realtà
+- CO₂ risparmiata, EcoPunti e i contenuti delle pagine statiche sono dimostrativi
+- Con il simulatore sempre acceso il database cresce di circa 200k+ righe al giorno
+- Mancanza di un login con autenticazione pensata solo per il locale
