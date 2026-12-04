@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoHomeAdvisor - Consumi eccessivi</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="menu" class="menu-toggle">
+    <label for="menu" class="overlay"></label>
+
+    <aside class="barra">
+        <div class="logo-riga">
+            <div class="logo">
+                <div class="logo-icona">🍃</div>
+                <div>
+                    <h1>EcoHomeAdvisor</h1>
+                    <p>Vivere sostenibile</p>
+                </div>
+            </div>
+            <label for="menu" class="chiudi-menu">✕</label>
+        </div>
+
+        <nav>
+            <div>
+                <p class="gruppo">Panoramica</p>
+                <a href="index.html" class="voce"><span class="ico">📊</span> Dashboard</a>
+            </div>
+            <div>
+                <p class="gruppo">Monitoraggio</p>
+                <a href="consumo.html" class="voce"><span class="ico">⚡</span> Consumo</a>
+                <a href="riconosciuti.html" class="voce"><span class="ico">🔍</span> Riconosciuti</a>
+                <a href="eccessi.html" class="voce attiva"><span class="ico">⚠️</span> Consumi eccessivi</a>
+                <a href="bollette.html" class="voce"><span class="ico">🧾</span> Bollette</a>
+            </div>
+            <div>
+                <p class="gruppo">Miglioramento</p>
+                <a href="consigli.html" class="voce"><span class="ico">💡</span> Consigli</a>
+                <a href="sfide.html" class="voce"><span class="ico">🌱</span> Sfide Eco</a>
+                <a href="obiettivi.html" class="voce"><span class="ico">🎯</span> Obiettivi CO2</a>
+            </div>
+        </nav>
+
+        <div class="premium-riquadro">
+            <div class="premium">
+                <div class="premium-titolo">⭐ Passa a Premium</div>
+                <p>Sblocca consigli avanzati e rilevamento perdite in tempo reale.</p>
+                <div class="premium-bottone">Scopri di più</div>
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <header class="testata">
+            <div class="titoli">
+                <label for="menu" class="apri-menu">☰</label>
+                <div>
+                    <h2 class="titolo">Consumi eccessivi</h2>
+                    <p class="sottotitolo">Superamenti della soglia di potenza</p>
+                </div>
+            </div>
+            <div class="azioni">
+                <div class="tondo">🔔</div>
+                <button class="tondo" id="ingranaggio" aria-label="Impostazioni">⚙️</button>
+                <div class="avatar">RL</div>
+            </div>
+        </header>
+
+        <div class="contenuto">
+            <div class="pagina">
+                <div class="scheda p6 segnaposto">
+                    <div class="grande">⚠️</div>
+                    <h3 class="scheda-titolo m2">Consumi eccessivi</h3>
+                    <p class="sm grigio">Sezione non ancora attiva: qui compariranno gli intervalli in cui la potenza supera la soglia impostata.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="js/ingranaggio.js"></script>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EcoHomeAdvisor - Bollette</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <input type="checkbox" id="menu" class="menu-toggle">
+    <label for="menu" class="overlay"></label>
+
+    <aside class="barra">
+        <div class="logo-riga">
+            <div class="logo">
+                <div class="logo-icona">🍃</div>
+                <div>
+                    <h1>EcoHomeAdvisor</h1>
+                    <p>Vivere sostenibile</p>
+                </div>
+            </div>
+            <label for="menu" class="chiudi-menu">✕</label>
+        </div>
+
+        <nav>
+            <div>
+                <p class="gruppo">Panoramica</p>
+                <a href="index.html" class="voce"><span class="ico">📊</span> Dashboard</a>
+            </div>
+            <div>
+                <p class="gruppo">Monitoraggio</p>
+                <a href="consumo.html" class="voce"><span class="ico">⚡</span> Consumo</a>
+                <a href="riconosciuti.html" class="voce"><span class="ico">🔍</span> Riconosciuti</a>
+                <a href="eccessi.html" class="voce"><span class="ico">⚠️</span> Consumi eccessivi</a>
+                <a href="bollette.html" class="voce attiva"><span class="ico">🧾</span> Bollette</a>
+            </div>
+            <div>
+                <p class="gruppo">Miglioramento</p>
+                <a href="consigli.html" class="voce"><span class="ico">💡</span> Consigli</a>
+                <a href="sfide.html" class="voce"><span class="ico">🌱</span> Sfide Eco</a>
+                <a href="obiettivi.html" class="voce"><span class="ico">🎯</span> Obiettivi CO2</a>
+            </div>
+        </nav>
+
+        <div class="premium-riquadro">
+            <div class="premium">
+                <div class="premium-titolo">⭐ Passa a Premium</div>
+                <p>Sblocca consigli avanzati e rilevamento perdite in tempo reale.</p>
+                <div class="premium-bottone">Scopri di più</div>
+            </div>
+        </div>
+    </aside>
+
+    <main>
+        <header class="testata">
+            <div class="titoli">
+                <label for="menu" class="apri-menu">☰</label>
+                <div>
+                    <h2 class="titolo">Bollette</h2>
+                    <p class="sottotitolo">Gestisci e monitora le tue spese energetiche</p>
+                </div>
+            </div>
+            <div class="azioni">
+                <div class="tondo">🔔</div>
+                <button class="tondo" id="ingranaggio" aria-label="Impostazioni">⚙️</button>
+                <div class="avatar">RL</div>
+            </div>
+        </header>
+
+        <div class="contenuto">
+            <div class="pagina">
+                <div class="griglia tre-md">
+                    <div class="scheda p5 centrato" style="display:flex;flex-direction:column"><p class="etichetta">Totale bollette</p><h3 class="valore">272,20 €</h3></div>
+                    <div class="scheda p5 centrato" style="display:flex;flex-direction:column"><p class="etichetta">In attesa</p><h3 class="valore">1</h3></div>
+                    <div class="caricamento">
+                        <div>
+                            <h4 class="semi nero sm">📄 Carica una bolletta</h4>
+                            <p class="xs grigio" style="margin-top:4px">Trascina il PDF o clicca per caricare</p>
+                        </div>
+                        <div class="btn-statico ampio">Carica</div>
+                    </div>
+                </div>
+
+                <div class="scheda p6 scorri">
+                    <h3 class="scheda-titolo m6">Le tue bollette</h3>
+                    <div class="minimo">
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">⚡</span><div><div class="semi nero sm">Elettricità</div><div class="xs grigio">Ottobre 2024</div></div></div>
+                            <div class="sm w6 centro" style="color:#4b5563">320 kWh</div>
+                            <div class="xs medio w6 centro" style="color:#16a34a">↓ 8%</div>
+                            <div class="grassetto nero sm w6 destra">89,40 €</div>
+                            <div class="w6 destra"><span class="stato attesa-p">In attesa</span></div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">⚡</span><div><div class="semi nero sm">Elettricità</div><div class="xs grigio">Settembre 2024</div></div></div>
+                            <div class="sm w6 centro" style="color:#4b5563">348 kWh</div>
+                            <div class="xs medio w6 centro" style="color:#ef4444">↑ 4%</div>
+                            <div class="grassetto nero sm w6 destra">97,20 €</div>
+                            <div class="w6 destra"><span class="stato pagata">Pagata</span></div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">🔥</span><div><div class="semi nero sm">Gas</div><div class="xs grigio">Ottobre 2024</div></div></div>
+                            <div class="sm w6 centro" style="color:#4b5563">180 kWh</div>
+                            <div class="xs medio w6 centro" style="color:#16a34a">↓ 12%</div>
+                            <div class="grassetto nero sm w6 destra">54,60 €</div>
+                            <div class="w6 destra"><span class="stato pagata">Pagata</span></div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">💧</span><div><div class="semi nero sm">Acqua</div><div class="xs grigio">Settembre 2024</div></div></div>
+                            <div class="sm w6 centro" style="color:#9ca3af">—</div>
+                            <div class="xs medio w6 centro" style="color:#16a34a">↓ 3%</div>
+                            <div class="grassetto nero sm w6 destra">31,00 €</div>
+                            <div class="w6 destra"><span class="stato pagata">Pagata</span></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script type="module" src="js/ingranaggio.js"></script>
+</body>
+</html>
