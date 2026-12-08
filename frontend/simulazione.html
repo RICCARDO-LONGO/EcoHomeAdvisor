@@ -70,10 +70,110 @@
 
         <div class="contenuto">
             <div class="pagina">
-                <div class="scheda p6 segnaposto">
+                <div class="banner blu">
                     <div class="grande">🧪</div>
-                    <h3 class="scheda-titolo m2">Simulazione</h3>
-                    <p class="sm grigio">Sezione non ancora attiva: qui compariranno i controlli della simulazione.</p>
+                    <div>
+                        <h3>Come nascono i dati</h3>
+                        <p>Non è collegato nessun misuratore fisico: le letture sono generate dal server. La modalità di ogni apparecchio si cambia dall’ingranaggio in alto a destra.</p>
+                    </div>
+                </div>
+
+                <div class="griglia tre-md">
+                    <div class="scheda p5"><p class="etichetta">Nuova lettura ogni</p><h3 class="valore">3 secondi</h3></div>
+                    <div class="scheda p5"><p class="etichetta">Storico iniziale</p><h3 class="valore">60 giorni</h3></div>
+                    <div class="scheda p5"><p class="etichetta">Apparecchi iniziali</p><h3 class="valore">8</h3></div>
+                </div>
+
+                <div class="griglia quattro">
+                    <div class="scheda p5">
+                        <div class="m2" style="font-size:20px;line-height:28px">🟢</div>
+                        <h4 class="semi nero sm m2">Acceso</h4>
+                        <p class="xs grigio">Potenza massima dell’apparecchio.</p>
+                    </div>
+                    <div class="scheda p5">
+                        <div class="m2" style="font-size:20px;line-height:28px">⚫</div>
+                        <h4 class="semi nero sm m2">Spento</h4>
+                        <p class="xs grigio">Nessun assorbimento: 0 W.</p>
+                    </div>
+                    <div class="scheda p5">
+                        <div class="m2" style="font-size:20px;line-height:28px">🟡</div>
+                        <h4 class="semi nero sm m2">Stand-by</h4>
+                        <p class="xs grigio">Pochi watt di consumo residuo.</p>
+                    </div>
+                    <div class="scheda p5">
+                        <div class="m2" style="font-size:20px;line-height:28px">🌿</div>
+                        <h4 class="semi nero sm m2">Eco</h4>
+                        <p class="xs grigio">Circa il 50% della potenza massima.</p>
+                    </div>
+                </div>
+
+                <div class="scheda p6 scorri">
+                    <h3 class="scheda-titolo m4">Abitudini usate per lo storico</h3>
+                    <div class="minimo">
+                        <div class="bolletta xs semi grigio">
+                            <div class="w3">Apparecchio</div>
+                            <div class="w6 centro">Fascia 1</div>
+                            <div class="w6 centro">Fascia 2</div>
+                            <div class="w6 centro">Probabilità</div>
+                            <div class="w6 centro">A riposo</div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">❄️</span><div><div class="semi nero sm">Climatizzatore</div><div class="xs grigio">1.200 W</div></div></div>
+                            <div class="w6 centro sm">14–17</div>
+                            <div class="w6 centro sm">22–24</div>
+                            <div class="w6 centro sm">60%</div>
+                            <div class="w6 centro sm">Spento</div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">🧊</span><div><div class="semi nero sm">Frigorifero</div><div class="xs grigio">150 W</div></div></div>
+                            <div class="w6 centro sm">0–24</div>
+                            <div class="w6 centro sm">—</div>
+                            <div class="w6 centro sm">100%</div>
+                            <div class="w6 centro sm">Stand-by</div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">🚿</span><div><div class="semi nero sm">Scaldabagno</div><div class="xs grigio">1.500 W</div></div></div>
+                            <div class="w6 centro sm">6–8</div>
+                            <div class="w6 centro sm">19–21</div>
+                            <div class="w6 centro sm">60%</div>
+                            <div class="w6 centro sm">Stand-by</div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">🌀</span><div><div class="semi nero sm">Lavatrice</div><div class="xs grigio">2.000 W</div></div></div>
+                            <div class="w6 centro sm">9–11</div>
+                            <div class="w6 centro sm">—</div>
+                            <div class="w6 centro sm">40%</div>
+                            <div class="w6 centro sm">Spento</div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">🔥</span><div><div class="semi nero sm">Forno</div><div class="xs grigio">2.200 W</div></div></div>
+                            <div class="w6 centro sm">12–13</div>
+                            <div class="w6 centro sm">19–20</div>
+                            <div class="w6 centro sm">60%</div>
+                            <div class="w6 centro sm">Spento</div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">🍽️</span><div><div class="semi nero sm">Lavastoviglie</div><div class="xs grigio">1.800 W</div></div></div>
+                            <div class="w6 centro sm">13–14</div>
+                            <div class="w6 centro sm">21–22</div>
+                            <div class="w6 centro sm">50%</div>
+                            <div class="w6 centro sm">Spento</div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">📺</span><div><div class="semi nero sm">Televisore</div><div class="xs grigio">120 W</div></div></div>
+                            <div class="w6 centro sm">18–23</div>
+                            <div class="w6 centro sm">—</div>
+                            <div class="w6 centro sm">90%</div>
+                            <div class="w6 centro sm">Stand-by</div>
+                        </div>
+                        <div class="bolletta">
+                            <div class="riga g4 w3"><span class="ico emoji" style="width:32px">💡</span><div><div class="semi nero sm">Lampadina</div><div class="xs grigio">10 W</div></div></div>
+                            <div class="w6 centro sm">18–24</div>
+                            <div class="w6 centro sm">—</div>
+                            <div class="w6 centro sm">90%</div>
+                            <div class="w6 centro sm">Spento</div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
